@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    align-items: center;
+    
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.header{
+    /* width: 100%; */
+    display: grid;
+    justify-content: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    position: relative;
+    top: 30px;
+}
+
+.navbar{
+    margin-bottom: 20px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    background-color: yellow;
+    /* width: 1fr; */
+    color: rgb(23, 21, 21);
+    align-items: center;
+    border-radius: 10px;
+    column-gap: 15px;
+    position: sticky;
+    z-index: 1000px;
+    font-size: 1rem;
+    flex-wrap: wrap;
+}
+.navbar ul li{
+    list-style-type:none ;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: black;
+}
+.logo{
+    background-color: rgb(17, 9, 9);
+    color: yellow;
+    align-items: center;
+    justify-content: center;
+    /* text-align: center; */
+    display: flex;
+    border-radius: 5px;
+    height: 30px;
+    padding: 10px;
+}
+.logo img{
+    width: 30px;
+   
+}
+.navbar button{
+    background-color: rgb(17, 9, 9);
+    color: yellow;
+    padding: 20px;
+    border-radius: 8px;
+    height: 53px;
+    
+
+}
+.section1{
+    display: grid;
+    padding: 10px;
+    justify-content: center;
+}
+.section1 h1{
+    font-size: 3rem;
+    text-align: center;
+    color: rgb(17, 9, 9);
+}
+.section1 p{
+    font-size: 1rem;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.section1 button{
+    margin-top: 10px;
+    width: 200px    ;
+    padding: 20px;
+    background-color: rgb(22, 20, 20);
+    color: white;
+    min-height: 40px;
+    border-radius: 10px;
+}
+.section2{
+    background-color: blue;
+    /* width: 100px; */
+    display: grid;   
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding:20px ;
+
+}
+.section2 h1{
+    display: inline;
+    background-color: black;
+    color: yellow;
+   
+}
+
